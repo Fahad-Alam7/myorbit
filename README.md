@@ -4,13 +4,9 @@
   <p><strong>Your entire life, in one orbit.</strong></p>
 
   <p>
-    <a href="https://your-myorbit-app.vercel.app" target="_blank">
+    <a href="https://myorbit-two.vercel.app/" target="_blank">
       <img src="https://img.shields.io/badge/Live_App-Open_on_Vercel-FF7A2F?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App on Vercel" />
     </a>
-  </p>
-
-  <p>
-    <em>Paste your deployed Vercel link above after deploying (e.g. <code>https://myorbit.vercel.app</code>).</em>
   </p>
 </div>
 
@@ -36,7 +32,7 @@ MyOrbit is a calm, offline-friendly personal app that keeps your everyday life o
 
 ## Live Site & Installing as an App
 
-1. Open the live site: **[your-myorbit-app.vercel.app](https://your-myorbit-app.vercel.app)** *(replace with your Vercel link)*
+1. Open the live site: **[myorbit-two.vercel.app](https://myorbit-two.vercel.app/)**
 2. To install on your phone or laptop, open the browser menu and tap **Add to Home Screen** or **Install App**.
 
 ---
